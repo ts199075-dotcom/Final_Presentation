@@ -902,62 +902,142 @@ export const SCREENSHOT_PLACEHOLDERS: ScreenshotPlaceholder[] = [
     title: 'Smart WorkSpace — Sign-In Portal',
     titleAr: 'شاشة تسجيل الدخول إلى المنصة',
     caption:
-      'Clean authentication screen where employees and managers sign in securely to access their role-based workspace.',
+      'The entry point of the platform. Every user signs in with their email and password to access the workspace configured for their role.',
     captionAr:
-      'شاشة تسجيل دخول بسيطة وآمنة تتيح للموظفين والمديرين الدخول إلى مساحة العمل وفقاً لصلاحياتهم.',
-    moduleRef: 'Authentication Portal',
+      'نقطة البداية في المنصة حيث يسجل كل مستخدم الدخول للوصول إلى مساحة العمل الخاصة بدوره.',
+    moduleRef: 'Step 01 · Entry & Authentication',
     moduleRefAr: 'بوابة تسجيل الدخول',
     imageUrl: '/assets/aistudio/image_d7fa395d.png',
   },
   {
     id: 'shot-2',
     index: '02',
-    title: 'Overtime Request & Approval Queue',
-    titleAr: 'شاشة طلبات واعتماد العمل الإضافي',
-    caption: 'Placeholder for employee overtime submission form and manager approval workflow screen.',
-    captionAr: 'مكان مخصص لصورة نموذج تقديم العمل الإضافي وشاشة موافقة المدير.',
-    moduleRef: 'Overtime Module',
-    moduleRefAr: 'وحدة الإضافي',
+    title: 'Employee — Personal Workspace Dashboard',
+    titleAr: 'لوحة تحكم الموظف',
+    caption:
+      'Once signed in, the employee sees their attendance summary, total recorded working hours, assigned projects progress, and current tasks at a glance.',
+    captionAr:
+      'بعد تسجيل الدخول يتابع الموظف ملخص حضوره وساعات عمله ومشاريعه ومهامه الحالية.',
+    moduleRef: 'Step 02 · Employee Home',
+    moduleRefAr: 'الصفحة الرئيسية للموظف',
+    imageUrl: '/assets/aistudio/image_7f853071.png',
   },
   {
     id: 'shot-3',
     index: '03',
-    title: 'Payroll Calculation & Review Dashboard',
-    titleAr: 'لوحة حساب ومراجعة الرواتب',
-    caption: 'Placeholder for monthly salary sheet showing entitlements, approved overtime, and deductions.',
-    captionAr: 'مكان مخصص لكشف الرواتب الشهري شاملة المستحقات والإضافي والخصومات.',
-    moduleRef: 'Payroll Module',
-    moduleRefAr: 'وحدة الرواتب',
+    title: 'Employee — Daily Attendance & Calendar',
+    titleAr: 'الحضور اليومي والتقويم الشهري',
+    caption:
+      'Employees check in and check out daily, monitor present, late, and absent totals, and select any date in the Monthly Overview calendar to view exact timestamps.',
+    captionAr:
+      'يسجل الموظف الحضور والانصراف ويراجع إحصائيات الشهر وتفاصيل كل يوم من التقويم.',
+    moduleRef: 'Step 03 · Daily Check-In',
+    moduleRefAr: 'تسجيل الحضور اليومي',
+    imageUrl: '/assets/aistudio/image_4e03622b.png',
   },
   {
     id: 'shot-4',
     index: '04',
-    title: 'Projects & Sprint Progress Board',
-    titleAr: 'لوحة المشاريع وتقدم دورات العمل',
-    caption: 'Placeholder for project overview, sprint cycles, and deadline monitoring screen.',
-    captionAr: 'مكان مخصص لنظرة عامة على المشاريع ودورات العمل ومراقبة المواعيد.',
-    moduleRef: 'Projects & Sprints',
-    moduleRefAr: 'المشاريع والدورات',
+    title: 'Employee — Overtime Requests & History',
+    titleAr: 'طلبات وسجل العمل الإضافي',
+    caption:
+      'Employees submit extra working hours linked to a specific project and reason within the daily limit, while tracking approved amounts, pending requests, and full history.',
+    captionAr:
+      'يقدم الموظف طلبات العمل الإضافي المرتبطة بالمشروع ويتابع حالة الموافقة والسجل الكامل.',
+    moduleRef: 'Step 04 · Overtime Submission',
+    moduleRefAr: 'طلبات العمل الإضافي',
+    imageUrl: '/assets/aistudio/image_4b054d92.png',
   },
   {
     id: 'shot-5',
     index: '05',
-    title: 'Task Workspace with Comments & Files',
-    titleAr: 'مساحة المهام والتعليقات والملفات',
-    caption: 'Placeholder for task detail view showing assignments, status tracking, comments, and attachments.',
-    captionAr: 'مكان مخصص لتفاصيل المهمة وتحديثات الحالة والتعليقات والمرفقات.',
-    moduleRef: 'Task Management',
-    moduleRefAr: 'إدارة المهام',
+    title: 'Team Leader — Tasks Management',
+    titleAr: 'إدارة المهام لقائد الفريق',
+    caption:
+      'Team Leaders create new tasks, assign them to team members, filter by status (To Do, In Progress, Completed), and track completion progress and due dates.',
+    captionAr:
+      'ينشئ قائد الفريق المهام ويعينها للأعضاء ويتابع نسب الإنجاز ومواعيد التسليم.',
+    moduleRef: 'Step 05 · Team Coordination',
+    moduleRefAr: 'إدارة المهام والفرق',
+    imageUrl: '/assets/aistudio/image_ead5bb49.png',
   },
   {
     id: 'shot-6',
     index: '06',
-    title: 'Reports & Notifications Center',
-    titleAr: 'مركز التقارير والإشعارات',
-    caption: 'Placeholder for downloadable reports and real-time operational notification panel.',
-    captionAr: 'مكان مخصص للتقارير ولوحة الإشعارات التشغيلية الفورية.',
-    moduleRef: 'Reports & Notifications',
-    moduleRefAr: 'التقارير والإشعارات',
+    title: 'HR Officer — Live Attendance Dashboard',
+    titleAr: 'لوحة تحكم الموارد البشرية',
+    caption:
+      'HR monitors daily attendance records, on-time vs. late or absent counts, active attendance cards, and notifications in real time, with quick access to add new employees.',
+    captionAr:
+      'يتابع مسؤول الموارد البشرية الحضور اليومي والكروت النشطة والتنبيهات وإضافة الموظفين.',
+    moduleRef: 'Step 06 · HR Oversight',
+    moduleRefAr: 'إشراف الموارد البشرية',
+    imageUrl: '/assets/aistudio/image_5bff9a11.png',
+  },
+  {
+    id: 'shot-7',
+    index: '07',
+    title: 'Finance — Fines & Green Card Rewards',
+    titleAr: 'المالية — الغرامات ومكافآت الكارت الأخضر',
+    caption:
+      'Finance views the Green Card leaderboard, evaluates punctual employees for monetary rewards, and manages unpaid attendance fines so every record flows into payroll.',
+    captionAr:
+      'تراجع المالية قائمة الكروت الخضراء وتعتمد المكافآت والغرامات لربطها بالرواتب.',
+    moduleRef: 'Step 07 · Rewards & Fines',
+    moduleRefAr: 'المكافآت والغرامات',
+    imageUrl: '/assets/aistudio/image_118c80b8.png',
+  },
+  {
+    id: 'shot-8',
+    index: '08',
+    title: 'Finance — Monthly Payroll Generation',
+    titleAr: 'المالية — كشوف الرواتب الشهرية',
+    caption:
+      'Finance manages each monthly payroll period, combining base salary, approved overtime, rewards, and fines into calculated net salaries ready for submission.',
+    captionAr:
+      'تجهز المالية رواتب الشهر بدمج الراتب الأساسي والإضافي والمكافآت والخصومات تلقائياً.',
+    moduleRef: 'Step 08 · Payroll Processing',
+    moduleRefAr: 'إعداد الرواتب',
+    imageUrl: '/assets/aistudio/image_d134c97d.png',
+  },
+  {
+    id: 'shot-9',
+    index: '09',
+    title: 'Employee — My Payslip Breakdown',
+    titleAr: 'بيان الراتب الشهري للموظف',
+    caption:
+      'Closing the monthly cycle for the employee, this view displays their live net salary along with a transparent breakdown of basic pay, approved overtime sessions, rewards, and deductions.',
+    captionAr:
+      'يعرض للموظف صافي راتبه الشهري مع تفاصيل الراتب الأساسي والإضافي والمكافآت والخصومات.',
+    moduleRef: 'Step 09 · Salary Transparency',
+    moduleRefAr: 'شفافية الراتب',
+    imageUrl: '/assets/aistudio/image_cc66b6b6.png',
+  },
+  {
+    id: 'shot-10',
+    index: '10',
+    title: 'Admin — Company Overview Dashboard',
+    titleAr: 'لوحة الأدمن — نظرة شاملة على الشركة',
+    caption:
+      'At the executive level, the Admin Dashboard brings the entire organization together—monitoring total employees, active projects, task completion analytics, attendance, disciplinary cards, and company settings.',
+    captionAr:
+      'توفر لوحة الأدمن رؤية شاملة على مستوى الشركة لمتابعة الموظفين والمشاريع والمهام والحضور والضبط الإداري.',
+    moduleRef: 'Step 10 · Admin Control',
+    moduleRefAr: 'لوحة تحكم الأدمن',
+    imageUrl: '/assets/aistudio/image_ca60205e.png',
+  },
+  {
+    id: 'shot-11',
+    index: '11',
+    title: 'Admin — Company Analytics & Trends',
+    titleAr: 'لوحة الأدمن — تحليلات القوى العاملة والحضور',
+    caption:
+      'Gives the Admin visual analytics across the company, showing workforce distribution by department, recent 7-day attendance trends, and overall attendance rate.',
+    captionAr:
+      'تقدم للأدمن رسوماً بيانية لتوزيع الموظفين على الأقسام ومنحنى الحضور ونسبة الالتزام العامة.',
+    moduleRef: 'Step 11 · Admin Analytics',
+    moduleRefAr: 'تحليلات الشركة',
+    imageUrl: '/assets/aistudio/image_5b480dc2.png',
   },
 ];
 
