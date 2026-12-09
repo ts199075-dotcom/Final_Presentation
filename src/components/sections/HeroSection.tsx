@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+﻿import { useRef, useState } from 'react';
 import { motion, useScroll, useTransform } from 'motion/react';
 import {
   ArrowRight,
@@ -20,7 +20,7 @@ const PREVIEW_MODULES = [
   {
     id: 'attendance',
     label: 'Attendance Engine',
-    metric: '07:54 AM · Green Card',
+    metric: '07:54 AM آ· Green Card',
     icon: CalendarClock,
   },
   {
@@ -71,7 +71,7 @@ export function HeroSection({ onExplore, onJumpFeatures }: HeroSectionProps) {
           className="pointer-events-none absolute inset-0 overflow-hidden"
         >
           <img
-            src="/src/assets/images/obsidian_gold_sculpture_1796818313521.jpg"
+            src={`${import.meta.env.BASE_URL}src/assets/images/obsidian_gold_sculpture_1796818313521.jpg`}
             alt=""
             referrerPolicy="no-referrer"
             onError={() => setBackdropError(true)}
@@ -94,12 +94,12 @@ export function HeroSection({ onExplore, onJumpFeatures }: HeroSectionProps) {
             transition={{ duration: 0.5 }}
             className="text-xs sm:text-sm font-medium text-amber-300 tracking-wide"
           >
-            Staffly · Platform Keynote & Product Vision
+            Staffly آ· Platform Keynote & Product Vision
           </motion.p>
 
           <KineticHeading
             as="h2"
-            text="STAFFLY — SMART WORK SPACE"
+            text="STAFFLY â€” SMART WORK SPACE"
             className="mt-4 font-display text-3xl sm:text-5xl xl:text-6xl font-extrabold tracking-tight text-white leading-[1.08]"
           />
 
@@ -172,7 +172,7 @@ export function HeroSection({ onExplore, onJumpFeatures }: HeroSectionProps) {
                     Unified Operations Overview
                   </p>
                   <p className="text-xs text-slate-400 mt-0.5">
-                    Interactive concept preview · Click a module row to inspect flow
+                    Interactive concept preview آ· Click a module row to inspect flow
                   </p>
                 </div>
                 <span className="text-xs font-mono-tabular text-amber-300 shrink-0">
@@ -228,7 +228,7 @@ export function HeroSection({ onExplore, onJumpFeatures }: HeroSectionProps) {
                 className="mt-5 pt-4 border-t border-white/[0.08] text-xs text-slate-300"
               >
                 {selectedPreview === 'attendance' &&
-                  'Evaluates arrival time before 8:00 AM (Green), 8:00–9:00 AM (Blue), or after 9:00 AM (Black).'}
+                  'Evaluates arrival time before 8:00 AM (Green), 8:00â€“9:00 AM (Blue), or after 9:00 AM (Black).'}
                 {selectedPreview === 'overtime' &&
                   'Overtime requests route from Employee submission to Manager approval before payroll sync.'}
                 {selectedPreview === 'payroll' &&
@@ -247,7 +247,7 @@ export function HeroSection({ onExplore, onJumpFeatures }: HeroSectionProps) {
           >
             <p className="text-[11px] text-amber-300 font-medium">Role-Protected Access</p>
             <p className="text-xs text-white font-display font-semibold mt-0.5">
-              Employee · Leader · HR · Finance · Manager
+              Employee آ· Leader آ· HR آ· Finance آ· Manager
             </p>
           </motion.div>
 
@@ -266,3 +266,4 @@ export function HeroSection({ onExplore, onJumpFeatures }: HeroSectionProps) {
     </section>
   );
 }
+
