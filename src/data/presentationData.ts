@@ -106,7 +106,7 @@ export const INITIAL_TEAM_MEMBERS: TeamMember[] = [
     responsibilityAr: 'ظ‚ط§ط¦ط¯ ط§ظ„ظپط±ظٹظ‚ آ· ظ…ط·ظˆظ‘ط± ط§ظ„ظˆط§ط¬ظ‡ط© ط§ظ„ط®ظ„ظپظٹط© (Backend)',
     focusArea: 'Project Leadership & Backend',
     focusAreaAr: 'ظ‚ظٹط§ط¯ط© ط§ظ„ظ…ط´ط±ظˆط¹ ظˆط§ظ„ظ€ Backend',
-    photoUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_1767949a.png`,
+    photoUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_1767949a.webp`,
   },
   {
     id: 'member-2',
@@ -117,7 +117,7 @@ export const INITIAL_TEAM_MEMBERS: TeamMember[] = [
     responsibilityAr: 'ظ…ط·ظˆظ‘ط± ط§ظ„ظˆط§ط¬ظ‡ط© ط§ظ„ط£ظ…ط§ظ…ظٹط© (Frontend)',
     focusArea: 'UI & Client Experience',
     focusAreaAr: 'ظˆط§ط¬ظ‡ط§طھ ط§ظ„ظ…ط³طھط®ط¯ظ… ظˆط§ظ„ظ€ Frontend',
-    photoUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_a3518469.png`,
+    photoUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_a3518469.webp`,
   },
   {
     id: 'member-3',
@@ -128,7 +128,7 @@ export const INITIAL_TEAM_MEMBERS: TeamMember[] = [
     responsibilityAr: 'ظ…ط·ظˆظ‘ط± ط§ظ„ظˆط§ط¬ظ‡ط© ط§ظ„ط®ظ„ظپظٹط© (Backend)',
     focusArea: 'Server Logic & APIs',
     focusAreaAr: 'ظ…ظ†ط·ظ‚ ط§ظ„ط®ط§ط¯ظ… ظˆط§ظ„ظ€ Backend',
-    photoUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_f8155718.png`,
+    photoUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_f8155718.webp`,
   },
   {
     id: 'member-4',
@@ -139,7 +139,7 @@ export const INITIAL_TEAM_MEMBERS: TeamMember[] = [
     responsibilityAr: 'ظ…ط·ظˆظ‘ط± ط§ظ„ظˆط§ط¬ظ‡ط© ط§ظ„ط£ظ…ط§ظ…ظٹط© (Frontend)',
     focusArea: 'Interactive Interface',
     focusAreaAr: 'ط§ظ„ظˆط§ط¬ظ‡ط§طھ ط§ظ„طھظپط§ط¹ظ„ظٹط© ظˆط§ظ„ظ€ Frontend',
-    photoUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_e6580f52.png`,
+    photoUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_e6580f52.webp`,
   },
 ];
 
@@ -907,7 +907,7 @@ export const SCREENSHOT_PLACEHOLDERS: ScreenshotPlaceholder[] = [
       'ظ†ظ‚ط·ط© ط§ظ„ط¨ط¯ط§ظٹط© ظپظٹ ط§ظ„ظ…ظ†طµط© ط­ظٹط« ظٹط³ط¬ظ„ ظƒظ„ ظ…ط³طھط®ط¯ظ… ط§ظ„ط¯ط®ظˆظ„ ظ„ظ„ظˆطµظˆظ„ ط¥ظ„ظ‰ ظ…ط³ط§ط­ط© ط§ظ„ط¹ظ…ظ„ ط§ظ„ط®ط§طµط© ط¨ط¯ظˆط±ظ‡.',
     moduleRef: 'Step 01 آ· Entry & Authentication',
     moduleRefAr: 'ط¨ظˆط§ط¨ط© طھط³ط¬ظٹظ„ ط§ظ„ط¯ط®ظˆظ„',
-    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_d7fa395d.png`,
+    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_d7fa395d.webp`,
   },
   {
     id: 'shot-2',
@@ -920,7 +920,7 @@ export const SCREENSHOT_PLACEHOLDERS: ScreenshotPlaceholder[] = [
       'ط¨ط¹ط¯ طھط³ط¬ظٹظ„ ط§ظ„ط¯ط®ظˆظ„ ظٹطھط§ط¨ط¹ ط§ظ„ظ…ظˆط¸ظپ ظ…ظ„ط®طµ ط­ط¶ظˆط±ظ‡ ظˆط³ط§ط¹ط§طھ ط¹ظ…ظ„ظ‡ ظˆظ…ط´ط§ط±ظٹط¹ظ‡ ظˆظ…ظ‡ط§ظ…ظ‡ ط§ظ„ط­ط§ظ„ظٹط©.',
     moduleRef: 'Step 02 آ· Employee Home',
     moduleRefAr: 'ط§ظ„طµظپط­ط© ط§ظ„ط±ط¦ظٹط³ظٹط© ظ„ظ„ظ…ظˆط¸ظپ',
-    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_7f853071.png`,
+    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_7f853071.webp`,
   },
   {
     id: 'shot-3',
@@ -933,7 +933,7 @@ export const SCREENSHOT_PLACEHOLDERS: ScreenshotPlaceholder[] = [
       'ظٹط³ط¬ظ„ ط§ظ„ظ…ظˆط¸ظپ ط§ظ„ط­ط¶ظˆط± ظˆط§ظ„ط§ظ†طµط±ط§ظپ ظˆظٹط±ط§ط¬ط¹ ط¥ط­طµط§ط¦ظٹط§طھ ط§ظ„ط´ظ‡ط± ظˆطھظپط§طµظٹظ„ ظƒظ„ ظٹظˆظ… ظ…ظ† ط§ظ„طھظ‚ظˆظٹظ….',
     moduleRef: 'Step 03 آ· Daily Check-In',
     moduleRefAr: 'طھط³ط¬ظٹظ„ ط§ظ„ط­ط¶ظˆط± ط§ظ„ظٹظˆظ…ظٹ',
-    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_4e03622b.png`,
+    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_4e03622b.webp`,
   },
   {
     id: 'shot-4',
@@ -946,7 +946,7 @@ export const SCREENSHOT_PLACEHOLDERS: ScreenshotPlaceholder[] = [
       'ظٹظ‚ط¯ظ… ط§ظ„ظ…ظˆط¸ظپ ط·ظ„ط¨ط§طھ ط§ظ„ط¹ظ…ظ„ ط§ظ„ط¥ط¶ط§ظپظٹ ط§ظ„ظ…ط±طھط¨ط·ط© ط¨ط§ظ„ظ…ط´ط±ظˆط¹ ظˆظٹطھط§ط¨ط¹ ط­ط§ظ„ط© ط§ظ„ظ…ظˆط§ظپظ‚ط© ظˆط§ظ„ط³ط¬ظ„ ط§ظ„ظƒط§ظ…ظ„.',
     moduleRef: 'Step 04 آ· Overtime Submission',
     moduleRefAr: 'ط·ظ„ط¨ط§طھ ط§ظ„ط¹ظ…ظ„ ط§ظ„ط¥ط¶ط§ظپظٹ',
-    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_4b054d92.png`,
+    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_4b054d92.webp`,
   },
   {
     id: 'shot-5',
@@ -959,7 +959,7 @@ export const SCREENSHOT_PLACEHOLDERS: ScreenshotPlaceholder[] = [
       'ظٹظ†ط´ط¦ ظ‚ط§ط¦ط¯ ط§ظ„ظپط±ظٹظ‚ ط§ظ„ظ…ظ‡ط§ظ… ظˆظٹط¹ظٹظ†ظ‡ط§ ظ„ظ„ط£ط¹ط¶ط§ط، ظˆظٹطھط§ط¨ط¹ ظ†ط³ط¨ ط§ظ„ط¥ظ†ط¬ط§ط² ظˆظ…ظˆط§ط¹ظٹط¯ ط§ظ„طھط³ظ„ظٹظ….',
     moduleRef: 'Step 05 آ· Team Coordination',
     moduleRefAr: 'ط¥ط¯ط§ط±ط© ط§ظ„ظ…ظ‡ط§ظ… ظˆط§ظ„ظپط±ظ‚',
-    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_ead5bb49.png`,
+    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_ead5bb49.webp`,
   },
   {
     id: 'shot-6',
@@ -972,7 +972,7 @@ export const SCREENSHOT_PLACEHOLDERS: ScreenshotPlaceholder[] = [
       'ظٹطھط§ط¨ط¹ ظ…ط³ط¤ظˆظ„ ط§ظ„ظ…ظˆط§ط±ط¯ ط§ظ„ط¨ط´ط±ظٹط© ط§ظ„ط­ط¶ظˆط± ط§ظ„ظٹظˆظ…ظٹ ظˆط§ظ„ظƒط±ظˆطھ ط§ظ„ظ†ط´ط·ط© ظˆط§ظ„طھظ†ط¨ظٹظ‡ط§طھ ظˆط¥ط¶ط§ظپط© ط§ظ„ظ…ظˆط¸ظپظٹظ†.',
     moduleRef: 'Step 06 آ· HR Oversight',
     moduleRefAr: 'ط¥ط´ط±ط§ظپ ط§ظ„ظ…ظˆط§ط±ط¯ ط§ظ„ط¨ط´ط±ظٹط©',
-    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_5bff9a11.png`,
+    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_5bff9a11.webp`,
   },
   {
     id: 'shot-7',
@@ -985,7 +985,7 @@ export const SCREENSHOT_PLACEHOLDERS: ScreenshotPlaceholder[] = [
       'طھط±ط§ط¬ط¹ ط§ظ„ظ…ط§ظ„ظٹط© ظ‚ط§ط¦ظ…ط© ط§ظ„ظƒط±ظˆطھ ط§ظ„ط®ط¶ط±ط§ط، ظˆطھط¹طھظ…ط¯ ط§ظ„ظ…ظƒط§ظپط¢طھ ظˆط§ظ„ط؛ط±ط§ظ…ط§طھ ظ„ط±ط¨ط·ظ‡ط§ ط¨ط§ظ„ط±ظˆط§طھط¨.',
     moduleRef: 'Step 07 آ· Rewards & Fines',
     moduleRefAr: 'ط§ظ„ظ…ظƒط§ظپط¢طھ ظˆط§ظ„ط؛ط±ط§ظ…ط§طھ',
-    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_118c80b8.png`,
+    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_118c80b8.webp`,
   },
   {
     id: 'shot-8',
@@ -998,7 +998,7 @@ export const SCREENSHOT_PLACEHOLDERS: ScreenshotPlaceholder[] = [
       'طھط¬ظ‡ط² ط§ظ„ظ…ط§ظ„ظٹط© ط±ظˆط§طھط¨ ط§ظ„ط´ظ‡ط± ط¨ط¯ظ…ط¬ ط§ظ„ط±ط§طھط¨ ط§ظ„ط£ط³ط§ط³ظٹ ظˆط§ظ„ط¥ط¶ط§ظپظٹ ظˆط§ظ„ظ…ظƒط§ظپط¢طھ ظˆط§ظ„ط®طµظˆظ…ط§طھ طھظ„ظ‚ط§ط¦ظٹط§ظ‹.',
     moduleRef: 'Step 08 آ· Payroll Processing',
     moduleRefAr: 'ط¥ط¹ط¯ط§ط¯ ط§ظ„ط±ظˆط§طھط¨',
-    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_d134c97d.png`,
+    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_d134c97d.webp`,
   },
   {
     id: 'shot-9',
@@ -1011,7 +1011,7 @@ export const SCREENSHOT_PLACEHOLDERS: ScreenshotPlaceholder[] = [
       'ظٹط¹ط±ط¶ ظ„ظ„ظ…ظˆط¸ظپ طµط§ظپظٹ ط±ط§طھط¨ظ‡ ط§ظ„ط´ظ‡ط±ظٹ ظ…ط¹ طھظپط§طµظٹظ„ ط§ظ„ط±ط§طھط¨ ط§ظ„ط£ط³ط§ط³ظٹ ظˆط§ظ„ط¥ط¶ط§ظپظٹ ظˆط§ظ„ظ…ظƒط§ظپط¢طھ ظˆط§ظ„ط®طµظˆظ…ط§طھ.',
     moduleRef: 'Step 09 آ· Salary Transparency',
     moduleRefAr: 'ط´ظپط§ظپظٹط© ط§ظ„ط±ط§طھط¨',
-    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_cc66b6b6.png`,
+    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_cc66b6b6.webp`,
   },
   {
     id: 'shot-10',
@@ -1024,7 +1024,7 @@ export const SCREENSHOT_PLACEHOLDERS: ScreenshotPlaceholder[] = [
       'طھظˆظپط± ظ„ظˆط­ط© ط§ظ„ط£ط¯ظ…ظ† ط±ط¤ظٹط© ط´ط§ظ…ظ„ط© ط¹ظ„ظ‰ ظ…ط³طھظˆظ‰ ط§ظ„ط´ط±ظƒط© ظ„ظ…طھط§ط¨ط¹ط© ط§ظ„ظ…ظˆط¸ظپظٹظ† ظˆط§ظ„ظ…ط´ط§ط±ظٹط¹ ظˆط§ظ„ظ…ظ‡ط§ظ… ظˆط§ظ„ط­ط¶ظˆط± ظˆط§ظ„ط¶ط¨ط· ط§ظ„ط¥ط¯ط§ط±ظٹ.',
     moduleRef: 'Step 10 آ· Admin Control',
     moduleRefAr: 'ظ„ظˆط­ط© طھط­ظƒظ… ط§ظ„ط£ط¯ظ…ظ†',
-    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_ca60205e.png`,
+    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_ca60205e.webp`,
   },
   {
     id: 'shot-11',
@@ -1037,7 +1037,7 @@ export const SCREENSHOT_PLACEHOLDERS: ScreenshotPlaceholder[] = [
       'طھظ‚ط¯ظ… ظ„ظ„ط£ط¯ظ…ظ† ط±ط³ظˆظ…ط§ظ‹ ط¨ظٹط§ظ†ظٹط© ظ„طھظˆط²ظٹط¹ ط§ظ„ظ…ظˆط¸ظپظٹظ† ط¹ظ„ظ‰ ط§ظ„ط£ظ‚ط³ط§ظ… ظˆظ…ظ†ط­ظ†ظ‰ ط§ظ„ط­ط¶ظˆط± ظˆظ†ط³ط¨ط© ط§ظ„ط§ظ„طھط²ط§ظ… ط§ظ„ط¹ط§ظ…ط©.',
     moduleRef: 'Step 11 آ· Admin Analytics',
     moduleRefAr: 'طھط­ظ„ظٹظ„ط§طھ ط§ظ„ط´ط±ظƒط©',
-    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_5b480dc2.png`,
+    imageUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_5b480dc2.webp`,
   },
 ];
 
