@@ -1,0 +1,6 @@
+{
+  "name": "Smart Work Space",
+  "description": "An Integrated Employee & Workplace Management Platform — Interactive DEPI Graduation Project Presentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
