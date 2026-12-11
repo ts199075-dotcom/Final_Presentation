@@ -8,13 +8,13 @@ export interface NavItem {
 }
 
 const NAV_ITEMS: NavItem[] = [
-  { id: 'home', label: 'Home' },
+  { id: 'team', label: 'Team' },
   { id: 'problem', label: 'Problem' },
+  { id: 'home', label: 'Home' },
   { id: 'solution', label: 'Solution' },
   { id: 'features', label: 'Features' },
   { id: 'workflow', label: 'Workflow' },
   { id: 'architecture', label: 'Architecture' },
-  { id: 'team', label: 'Team' },
 ];
 
 interface NavbarProps {

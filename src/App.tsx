@@ -22,9 +22,9 @@ import {
 
 const SECTION_IDS = [
   'team',
-  'home',
   'hook',
   'problem',
+  'home',
   'solution',
   'features',
   'workflow',
@@ -88,20 +88,20 @@ export default function App() {
           {/* Section 01: Team Introduction */}
           <TeamIntroSection
             members={INITIAL_TEAM_MEMBERS}
-            onEnterPresentation={() => scrollToSection('home')}
+            onEnterPresentation={() => scrollToSection('hook')}
           />
 
-          {/* Section 02: Cinematic Hero */}
-          <HeroSection
-            onExplore={() => scrollToSection('hook')}
-            onJumpFeatures={() => scrollToSection('features')}
-          />
-
-          {/* Section 03: The Hook */}
+          {/* Section 02: Workplace Problem & Hook */}
           <HookSection onNextSection={() => scrollToSection('problem')} />
 
-          {/* Section 04: The Problem */}
+          {/* Section 03: The Problem Comparison */}
           <ProblemSection />
+
+          {/* Section 04: Cinematic Hero (Solution Reveal) */}
+          <HeroSection
+            onExplore={() => scrollToSection('solution')}
+            onJumpFeatures={() => scrollToSection('features')}
+          />
 
           {/* Section 05: Our Solution */}
           <SolutionSection />
